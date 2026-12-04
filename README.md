@@ -1,4 +1,4 @@
-# Pengin
+# Penguin
 
 > He just wanted a good object ID generator
 
@@ -13,7 +13,7 @@ BSON Object ID spec: https://specifications.readthedocs.io/en/latest/bson-object
 Penguin provides the same interface as `BSON::ObjectId` so you should be able to
 drop it in as a replacement. If not, that's a bug.
 
-Here's a shortlist of what you likely want to do this with gem:
+Here's a shortlist of what you likely want to do with this gem:
 
 - Generate IDs: `Penguin::ObjectId.new`
 - Convert IDs to strings: `Penguin::ObjectId.new.to_s`
