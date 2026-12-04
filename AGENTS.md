@@ -11,7 +11,7 @@
   compiled into into `lib/penguin_object_id.bundle` via rb-sys.
 - Ruby level tests and benchmarks sit in `test/`, following `test_*.rb` and
   `bench_*.rb` patterns.
-- The BSON Object ID spec can be found in `specifications/object_id.md`
+- The BSON Object ID spec can be found in `specifications/objectid.md`
 
 ## Build, Test, and Development Commands
 
